@@ -24,23 +24,23 @@
 <line x1="220" y1="40" x2="731" y2="40" stroke="#30363d" class="draw"/>
 <text x="840" y="44" font-size="11" class="mu" text-anchor="end" font-weight="400" >~/03-projects</text>
 <text x="40" y="100" font-size="13" class="fg" text-anchor="start" font-weight="700" letter-spacing="1">01 / AUTOCONNECT</text>
-<text x="40" y="120" font-size="11.5" class="fg" text-anchor="start" font-weight="400" >Automotive CX platform — Laravel APIs for vehicle reservations, service bookings and payments.</text>
-<text x="40" y="138" font-size="9.5" class="mu" text-anchor="start" font-weight="400" letter-spacing="1.5">PARALLEL · LARAVEL · PAYMENTS · SAP INTEGRATION</text>
+<text x="40" y="120" font-size="11.5" class="fg" text-anchor="start" font-weight="400" >Laravel APIs for vehicle catalogs, service bookings and payments.</text>
+<text x="40" y="138" font-size="9.5" class="mu" text-anchor="start" font-weight="400" letter-spacing="1.5">PARALLEL · LARAVEL · PAYMENTS · DEALER INTEGRATIONS</text>
 <line x1="40" y1="152" x2="840" y2="152" stroke="#30363d" stroke-width="1"/>
 <text x="40" y="170" font-size="13" class="fg" text-anchor="start" font-weight="700" letter-spacing="1">02 / PROPERTY CENTRAL</text>
-<text x="40" y="190" font-size="11.5" class="fg" text-anchor="start" font-weight="400" >Real estate CX platform — project &amp; unit discovery, inquiries and reservations.</text>
+<text x="40" y="190" font-size="11.5" class="fg" text-anchor="start" font-weight="400" >Inventory, reservations and payment APIs for real estate developers.</text>
 <text x="40" y="208" font-size="9.5" class="mu" text-anchor="start" font-weight="400" letter-spacing="1.5">PARALLEL · LARAVEL · REAL ESTATE</text>
 <line x1="40" y1="222" x2="840" y2="222" stroke="#30363d" stroke-width="1"/>
 <text x="40" y="240" font-size="13" class="fg" text-anchor="start" font-weight="700" letter-spacing="1">03 / FINANCING SOLUTION</text>
-<text x="40" y="260" font-size="11.5" class="fg" text-anchor="start" font-weight="400" >Financing workflows connected to the vehicle purchase journey.</text>
+<text x="40" y="260" font-size="11.5" class="fg" text-anchor="start" font-weight="400" >Backend workflows connecting financing applications and approvals to the vehicle purchase.</text>
 <text x="40" y="278" font-size="9.5" class="mu" text-anchor="start" font-weight="400" letter-spacing="1.5">PARALLEL · WORKFLOWS · DATA CONSISTENCY</text>
 <line x1="40" y1="292" x2="840" y2="292" stroke="#30363d" stroke-width="1"/>
-<text x="40" y="310" font-size="13" class="fg" text-anchor="start" font-weight="700" letter-spacing="1">04 / MEDICAOS</text>
-<text x="40" y="330" font-size="11.5" class="fg" text-anchor="start" font-weight="400" >Multi-tenant clinic SaaS — tenant isolation, roles, queues, EMR, prescriptions, billing.</text>
-<text x="40" y="348" font-size="9.5" class="mu" text-anchor="start" font-weight="400" letter-spacing="1.5">SELF-EMPLOYED · MULTI-TENANCY · LARAVEL · REACT</text>
+<text x="40" y="310" font-size="13" class="fg" text-anchor="start" font-weight="700" letter-spacing="1">04 / MANSOUR AUTOMOTIVE &amp; SOUEAST EGYPT</text>
+<text x="40" y="330" font-size="11.5" class="fg" text-anchor="start" font-weight="400" >Backend services and integrations for automotive sales and service apps.</text>
+<text x="40" y="348" font-size="9.5" class="mu" text-anchor="start" font-weight="400" letter-spacing="1.5">PARALLEL · LARAVEL APIS · AUTOMOTIVE INTEGRATIONS</text>
 <line x1="40" y1="362" x2="840" y2="362" stroke="#30363d" stroke-width="1"/>
-<text x="40" y="380" font-size="13" class="fg" text-anchor="start" font-weight="700" letter-spacing="1">05 / ERP · CRM · E-COMMERCE</text>
-<text x="40" y="400" font-size="11.5" class="fg" text-anchor="start" font-weight="400" >Business systems — ERP modules, customer management and online stores with checkout.</text>
-<text x="40" y="418" font-size="9.5" class="mu" text-anchor="start" font-weight="400" letter-spacing="1.5">ERAASOFT · FREELANCE · LARAVEL · REACT</text>
+<text x="40" y="380" font-size="13" class="fg" text-anchor="start" font-weight="700" letter-spacing="1">05 / E-COMMERCE · CRM · ERP</text>
+<text x="40" y="400" font-size="11.5" class="fg" text-anchor="start" font-weight="400" >Bilingual storefronts and back-office systems, including Napolia’s storefront and Laravel backend.</text>
+<text x="40" y="418" font-size="9.5" class="mu" text-anchor="start" font-weight="400" letter-spacing="1.5">INDEPENDENT · ERAASOFT · YOURIDEA · INSTANT</text>
 <line x1="40" y1="432" x2="840" y2="432" stroke="#30363d" stroke-width="1"/>
 </svg>

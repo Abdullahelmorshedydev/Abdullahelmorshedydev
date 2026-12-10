@@ -27,13 +27,13 @@
 <text x="40" y="102" font-size="13" class="mu cap" text-anchor="start" font-weight="400" >BACKEND</text>
 <text x="158" y="102" font-size="13" class="fg" text-anchor="start" font-weight="400" >Laravel · PHP · REST APIs · Sanctum · Queues · Events · Jobs</text>
 <text x="40" y="128" font-size="13" class="mu cap" text-anchor="start" font-weight="400" >FRONTEND</text>
-<text x="158" y="128" font-size="13" class="fg" text-anchor="start" font-weight="400" >React · Next.js · TypeScript · Tailwind CSS</text>
+<text x="158" y="128" font-size="13" class="fg" text-anchor="start" font-weight="400" >React · Next.js · TypeScript · Tailwind CSS · GSAP · Three.js</text>
 <text x="40" y="154" font-size="13" class="mu cap" text-anchor="start" font-weight="400" >DATA</text>
 <text x="158" y="154" font-size="13" class="fg" text-anchor="start" font-weight="400" >MySQL · PostgreSQL · Redis</text>
 <text x="40" y="180" font-size="13" class="mu cap" text-anchor="start" font-weight="400" >INFRA</text>
-<text x="158" y="180" font-size="13" class="fg" text-anchor="start" font-weight="400" >Docker · Linux · Git · GitHub · CI/CD</text>
+<text x="158" y="180" font-size="13" class="fg" text-anchor="start" font-weight="400" >Docker · Linux · CI/CD · WHM/cPanel · Hostinger</text>
 <text x="40" y="206" font-size="13" class="mu cap" text-anchor="start" font-weight="400" >OBSERVE</text>
-<text x="158" y="206" font-size="13" class="fg" text-anchor="start" font-weight="400" >OpenTelemetry · SigNoz · Tracing · Metrics</text>
-<text x="40" y="232" font-size="13" class="mu cap" text-anchor="start" font-weight="400" >PRACTICE</text>
-<text x="158" y="232" font-size="13" class="fg" text-anchor="start" font-weight="400" >Clean Architecture · Code Review · Security · Arabic / RTL</text>
+<text x="158" y="206" font-size="13" class="fg" text-anchor="start" font-weight="400" >OpenTelemetry · SigNoz · Traces &amp; metrics at parallel</text>
+<text x="40" y="232" font-size="13" class="mu cap" text-anchor="start" font-weight="400" >MOBILE</text>
+<text x="158" y="232" font-size="13" class="fg" text-anchor="start" font-weight="400" >React Native · Working knowledge</text>
 </svg>

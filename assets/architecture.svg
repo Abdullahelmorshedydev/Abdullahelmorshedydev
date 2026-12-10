@@ -61,7 +61,7 @@
 <text x="775.0" y="239" font-size="9.5" class="mu" text-anchor="middle" font-weight="400" >cache · queues</text>
 <rect x="700" y="275" width="150" height="52" rx="3" fill="#0d1117" stroke="#8b949e" stroke-width="1"/>
 <text x="775.0" y="297" font-size="12" class="fg" text-anchor="middle" font-weight="600" >INTEGRATIONS</text>
-<text x="775.0" y="314" font-size="9.5" class="mu" text-anchor="middle" font-weight="400" >sap · payment gateways</text>
+<text x="775.0" y="314" font-size="9.5" class="mu" text-anchor="middle" font-weight="400" >payments · CRM · DMS</text>
 <rect x="495" y="330" width="175" height="52" rx="3" fill="#0d1117" stroke="#8b949e" stroke-width="1"/>
 <text x="582.5" y="352" font-size="12" class="fg" text-anchor="middle" font-weight="600" >OPENTELEMETRY</text>
 <text x="582.5" y="369" font-size="9.5" class="mu" text-anchor="middle" font-weight="400" >traces → signoz</text>
